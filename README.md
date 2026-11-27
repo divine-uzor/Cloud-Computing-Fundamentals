@@ -6,8 +6,6 @@ The materials are organized by topic to provide a practical reference for unders
 
 ## Course Materials
 
-## Course Materials
-
 | # | File | Topics Covered |
 | --- | --- | --- |
 | 1 | [Cloud Computing 101](./Cloud%20Computing%20101.pdf) | What is cloud computing, deployment models (Public, Private, Hybrid, Community, Multi-cloud), cloud model comparison, CapEx vs OpEx, consumption-based model, cloud benefits, and cloud service types (IaaS, PaaS, SaaS) and the shared responsibility model |
