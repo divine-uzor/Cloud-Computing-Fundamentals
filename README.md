@@ -67,10 +67,3 @@ LinkedIn: [linkedin.com/in/divine-uzor](https://www.linkedin.com/in/divine-uzor)
 
 ⭐ If you find this repository useful, feel free to star it.
 
-## About Me
-
-I'm Divine Uzor, a cloud engineer documenting my journey through cloud concepts and Azure services.
-
-LinkedIn: [linkedin.com/in/divine-uzor](https://www.linkedin.com/in/divine-uzor)
-
-⭐ If you find this helpful, feel free to star the repository!
