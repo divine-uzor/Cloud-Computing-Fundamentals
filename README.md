@@ -1,6 +1,10 @@
 # Cloud Computing Fundamentals
 
-A personal documentation hub for cloud engineering concepts, focused on Microsoft Azure. This repository serves as my public knowledge base, covering core cloud principles, Azure services, and detailed notes built up topic by topic.
+A technical documentation repository covering cloud computing concepts and Microsoft Azure services. It brings together structured reference material on cloud models, Azure architecture, compute, networking, storage, identity, access management, and security.
+
+The materials are organized by topic to provide a practical reference for understanding cloud technologies and the services used to design, deploy, and manage cloud environments.
+
+## Course Materials
 
 ## Course Materials
 
@@ -51,9 +55,17 @@ More topics will be added as the documentation grows.
 
 ## About This Repository
 
-This is a personal knowledge base for cloud engineering, with a current focus on Microsoft Azure. Every topic gets documented here, from foundational concepts to service-level deep dives, building a reference that grows over time.
+This repository provides an organized reference to cloud computing fundamentals and Microsoft Azure services. It covers core concepts and service areas including cloud architecture, compute, networking, storage, identity, access management, and security.
 
-The goal is to keep everything organized, detailed, and publicly accessible for anyone who finds it useful.
+The documentation is intended to support technical reference, revision, and continued exploration of Microsoft cloud infrastructure.
+
+## About Me
+
+I'm Divine Uzor, focused on IT operations, infrastructure support, systems administration, and Microsoft cloud technologies.
+
+LinkedIn: [linkedin.com/in/divine-uzor](https://www.linkedin.com/in/divine-uzor)
+
+⭐ If you find this repository useful, feel free to star it.
 
 ## About Me
 
